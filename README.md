@@ -277,6 +277,15 @@ FreeBSD 15.1-STABLE; older FreeBSD releases are not supported by these binaries.
 | x86_64 | `anicraft-<ver>-freebsd-x86_64.tar.gz` |
 | aarch64 (ARM64) | `anicraft-<ver>-freebsd-aarch64.tar.gz` |
 
+The `anicraft` program links `libasound.so.2`, which the FreeBSD base system does not include. It
+does not start until the `alsa-lib` package is installed. Install the package, then unpack the
+archive anywhere:
+
+```sh
+pkg install alsa-lib
+tar -xzf anicraft-<ver>-freebsd-x86_64.tar.gz
+```
+
 ### Web (WebAssembly)
 
 | Build | File | Notes |

@@ -17,7 +17,7 @@ lists every build, with a `SHA256SUMS.txt` file so you can check what you downlo
 | Windows (x64 or ARM64) | the `.msi` installer | Double-click it. By default it installs for your account only and doesn't need an administrator. You can choose to install it for everyone on the computer instead. A portable `.zip` is there too if you'd rather not install. |
 | macOS (Apple silicon and Intel) | the `.dmg` | Open it and drag AniCraft to Applications. The app is signed and notarized. |
 | Linux (x86_64 or ARM64) | `.AppImage`, `.flatpak`, `.deb`, `.rpm`, `.pkg.tar.zst` or `.tar.gz` | The AppImage runs anywhere. Install the Flatpak with `flatpak install --user` and the file name. Use the `.deb` on Debian and Ubuntu, the `.rpm` on Fedora and openSUSE, and the `.pkg.tar.zst` on Arch Linux (`pacman -U` and the file name). |
-| FreeBSD | the `.tar.gz` | Unpack it anywhere. |
+| FreeBSD | the `.tar.gz` | Install the sound library first with `pkg install alsa-lib` (AniCraft doesn't start without it), then unpack the archive anywhere. |
 
 Every installer sets AniCraft up to open `.anicraft` documents. Animate's `.fla` and `.xfl`
 files show AniCraft under "Open with", but your default app for them doesn't change. The
