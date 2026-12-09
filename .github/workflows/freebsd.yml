@@ -1,5 +1,7 @@
 # Builds and tests the workspace on FreeBSD, inside a FreeBSD VM on a Linux runner
-# (GitHub has no FreeBSD runners). GPU tests skip themselves when the VM has no adapter.
+# (GitHub has no FreeBSD runners). GPU tests skip themselves when the VM has no adapter. It then
+# builds the x86_64 package with packaging/freebsd/package.sh and checks the archive's shared
+# libraries on a FreeBSD base system.
 name: FreeBSD
 
 on:
@@ -27,3 +29,4 @@ jobs:
     uses: storytold/craft-common-actions/.github/workflows/freebsd.yml@main
     with:
       craft-fonts-ref: b076417b5880bd4154bd22f00695b1d28c6bea83
+      run-package-check: true

@@ -11,6 +11,7 @@ How AniCraft is built into installers (ADR 0026). The family's shared release wo
 | `windows/` | MSI (WiX v5), portable zip, symbols zip; install policy checks ([README](windows/README.md)) |
 | `macos/` | Universal `AniCraft.app` on a DMG, CLI zip, signing and notarization |
 | `linux/` | AppImage, deb, rpm, tar.gz; Flatpak manifests; desktop entry, metainfo, MIME types |
+| `freebsd/` | tar.gz with a `/usr/local`-style tree (`bin/`, `share/`) |
 | `web/` | The web build's zip |
 
 ## Portable copies (ADR 0094)
